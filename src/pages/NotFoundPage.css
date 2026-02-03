@@ -1,0 +1,182 @@
+.not-found-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+   background:#b63a0d ;
+}
+
+.not-found-page::before {
+  content: '';
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+ 
+  opacity: 0.5;
+}
+
+.not-found-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+  max-width: 800px;
+  padding: 3rem 2rem;
+}
+.not-found-animation {
+  position: relative;
+  margin-bottom: 3rem;
+}
+
+.camera-icon {
+  font-size: 8rem;
+  margin-bottom: 1rem;
+  animation: float 3s ease-in-out infinite;
+}
+.error-code {
+  font-size: 8rem;
+  font-weight: 900;
+  line-height: 1;
+  text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.3);
+}
+.not-found-title {
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 1.5rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.not-found-description {
+  font-size: 1.3rem;
+  line-height: 1.8;
+  margin-bottom: 3rem;
+  opacity: 0.95;
+}
+.not-found-suggestions {
+  margin: 3rem 0;
+}
+
+.not-found-suggestions h3 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+}
+
+.suggestions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.suggestion-card {
+  background: rgba(11, 11, 11, 0.95);
+  padding: 2.5rem 2rem;
+  border-radius: 20px;
+  color: var(--text-color);
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.suggestion-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  background: rgb(57, 55, 55);
+}
+
+.suggestion-card i {
+  font-size: 3.5rem;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+.suggestion-card h4 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  color:white;
+
+}
+
+.suggestion-card p {
+  color: rgb(192, 190, 190);
+  line-height: 1.6;
+}
+
+/* Footer */
+.not-found-footer {
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin-top: 3rem;
+}
+
+.not-found-footer p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.not-found-footer a {
+  color: white;
+  font-weight: 700;
+  text-decoration: underline;
+  transition: opacity 0.3s ease;
+}
+
+.not-found-footer a:hover {
+  opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .camera-icon {
+    font-size: 5rem;
+  }
+
+  .error-code {
+    font-size: 5rem;
+  }
+
+  .not-found-title {
+    font-size: 2rem;
+  }
+
+  .not-found-description {
+    font-size: 1.1rem;
+  }
+
+  .not-found-suggestions h3 {
+    font-size: 1.5rem;
+  }
+
+  .suggestions-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .camera-icon {
+    font-size: 4rem;
+  }
+
+  .error-code {
+    font-size: 4rem;
+  }
+
+  .not-found-title {
+    font-size: 1.5rem;
+  }
+
+  .suggestion-card i {
+    font-size: 2.5rem;
+  }
+
+  .suggestion-card h4 {
+    font-size: 1.2rem;
+  }
+}
